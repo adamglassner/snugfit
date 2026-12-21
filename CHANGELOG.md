@@ -1,5 +1,25 @@
 # Changelog
 
+## Version 1.4.0 — December 2026
+
+### New puzzles: the December Collection
+Five new Christmas puzzles, each in all four difficulty levels:
+- Christmas Eve by the Fire
+- Snowy Main Street
+- Christmas Cookie Baking
+- Winter Farm Sleigh Ride
+- O Holy Night
+
+### State Puzzles: Iowa
+Iowa is the second state to arrive, with five puzzles:
+- Roseman Covered Bridge
+- Field of Dreams
+- Iowa State Capitol
+- Mississippi River Bluffs
+- Iowa Farm Country
+
+Snugfit now has 28 puzzles. Merry Christmas, and more states are on the way!
+
 ## Version 1.3.0 — November 2026
 
 ### The first State Puzzles: Michigan!

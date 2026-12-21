@@ -1,6 +1,38 @@
 {
   "collections": [
     {
+      "id": "2026-12",
+      "title": "December Collection",
+      "subtitle": "Christmas joy & winter wonder",
+      "puzzles": [
+        {
+          "id": "christmas-eve-by-the-fire",
+          "title": "Christmas Eve by the Fire",
+          "image": "christmas-eve-by-the-fire.jpg"
+        },
+        {
+          "id": "snowy-main-street",
+          "title": "Snowy Main Street",
+          "image": "snowy-main-street.jpg"
+        },
+        {
+          "id": "christmas-cookie-baking",
+          "title": "Christmas Cookie Baking",
+          "image": "christmas-cookie-baking.jpg"
+        },
+        {
+          "id": "winter-farm-sleigh-ride",
+          "title": "Winter Farm Sleigh Ride",
+          "image": "winter-farm-sleigh-ride.jpg"
+        },
+        {
+          "id": "o-holy-night",
+          "title": "O Holy Night",
+          "image": "o-holy-night.jpg"
+        }
+      ]
+    },
+    {
       "id": "2026-11",
       "title": "November Collection",
       "subtitle": "Thanksgiving & fall harvest",
@@ -158,8 +190,35 @@
           "title": "Iowa",
           "abbr": "IA",
           "icon": "iowa.png",
-          "comingSoon": true,
-          "puzzles": []
+          "comingSoon": false,
+          "puzzles": [
+            {
+              "id": "roseman-covered-bridge",
+              "title": "Roseman Covered Bridge",
+              "image": "roseman-covered-bridge.jpg"
+            },
+            {
+              "id": "field-of-dreams",
+              "title": "Field of Dreams",
+              "image": "field-of-dreams.jpg"
+            },
+            {
+              "id": "iowa-state-capitol",
+              "title": "Iowa State Capitol",
+              "image": "iowa-state-capitol.jpg"
+            },
+            {
+              "id": "mississippi-river-bluffs",
+              "title": "Mississippi River Bluffs",
+              "image": "mississippi-river-bluffs.jpg"
+            },
+            {
+              "id": "iowa-farm-country",
+              "title": "Iowa Farm Country",
+              "image": "iowa-farm-country.jpg"
+            }
+          ],
+          "subtitle": "The Hawkeye State"
         },
         {
           "id": "state-kansas",
