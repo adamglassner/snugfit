@@ -182,8 +182,35 @@
           "title": "Indiana",
           "abbr": "IN",
           "icon": "indiana.png",
-          "comingSoon": true,
-          "puzzles": []
+          "comingSoon": false,
+          "puzzles": [
+            {
+              "id": "indianapolis-motor-speedway",
+              "title": "Indianapolis Motor Speedway",
+              "image": "indianapolis-motor-speedway.jpg"
+            },
+            {
+              "id": "indiana-dunes",
+              "title": "Indiana Dunes",
+              "image": "indiana-dunes.jpg"
+            },
+            {
+              "id": "brown-county-fall-colors",
+              "title": "Brown County Fall Colors",
+              "image": "brown-county-fall-colors.jpg"
+            },
+            {
+              "id": "monument-circle-lights",
+              "title": "Monument Circle Lights",
+              "image": "monument-circle-lights.jpg"
+            },
+            {
+              "id": "amish-country",
+              "title": "Amish Country",
+              "image": "amish-country.jpg"
+            }
+          ],
+          "subtitle": "The Hoosier State"
         },
         {
           "id": "state-iowa",

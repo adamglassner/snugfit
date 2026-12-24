@@ -1,5 +1,17 @@
 # Changelog
 
+## Version 1.5.0 — December 2026
+
+### State Puzzles: Indiana
+Indiana is the third state to arrive, with five puzzles:
+- Indianapolis Motor Speedway
+- Indiana Dunes
+- Brown County Fall Colors
+- Monument Circle Lights
+- Amish Country
+
+Snugfit now has 33 puzzles, and more states are on the way!
+
 ## Version 1.4.0 — December 2026
 
 ### New puzzles: the December Collection
