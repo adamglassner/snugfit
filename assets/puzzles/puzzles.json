@@ -174,8 +174,35 @@
           "title": "Illinois",
           "abbr": "IL",
           "icon": "illinois.png",
-          "comingSoon": true,
-          "puzzles": []
+          "comingSoon": false,
+          "puzzles": [
+            {
+              "id": "chicago-skyline",
+              "title": "Chicago Skyline",
+              "image": "chicago-skyline.jpg"
+            },
+            {
+              "id": "cloud-gate",
+              "title": "Cloud Gate",
+              "image": "cloud-gate.jpg"
+            },
+            {
+              "id": "navy-pier",
+              "title": "Navy Pier",
+              "image": "navy-pier.jpg"
+            },
+            {
+              "id": "starved-rock",
+              "title": "Starved Rock",
+              "image": "starved-rock.jpg"
+            },
+            {
+              "id": "route-66",
+              "title": "Route 66",
+              "image": "route-66.jpg"
+            }
+          ],
+          "subtitle": "The Prairie State"
         },
         {
           "id": "state-indiana",
@@ -424,8 +451,35 @@
           "title": "Ohio",
           "abbr": "OH",
           "icon": "ohio.png",
-          "comingSoon": true,
-          "puzzles": []
+          "comingSoon": false,
+          "puzzles": [
+            {
+              "id": "hocking-hills",
+              "title": "Hocking Hills",
+              "image": "hocking-hills.jpg"
+            },
+            {
+              "id": "cleveland-lakefront",
+              "title": "Cleveland Lakefront",
+              "image": "cleveland-lakefront.jpg"
+            },
+            {
+              "id": "cincinnati-roebling-bridge",
+              "title": "Cincinnati Roebling Bridge",
+              "image": "cincinnati-roebling-bridge.jpg"
+            },
+            {
+              "id": "marblehead-lighthouse",
+              "title": "Marblehead Lighthouse",
+              "image": "marblehead-lighthouse.jpg"
+            },
+            {
+              "id": "lake-erie-amusement-park",
+              "title": "Lake Erie Amusement Park",
+              "image": "lake-erie-amusement-park.jpg"
+            }
+          ],
+          "subtitle": "The Buckeye State"
         },
         {
           "id": "state-oklahoma",

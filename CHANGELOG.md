@@ -1,5 +1,24 @@
 # Changelog
 
+## Version 1.6.0 — December 2026
+
+### State Puzzles: Ohio and Illinois
+Ohio, with five puzzles:
+- Hocking Hills
+- Cleveland Lakefront
+- Cincinnati Roebling Bridge
+- Marblehead Lighthouse
+- Lake Erie Amusement Park
+
+Illinois, with five puzzles:
+- Chicago Skyline
+- Cloud Gate
+- Navy Pier
+- Starved Rock
+- Route 66
+
+Snugfit now has 43 puzzles across five states. New York and Florida are coming soon!
+
 ## Version 1.5.0 — December 2026
 
 ### State Puzzles: Indiana
